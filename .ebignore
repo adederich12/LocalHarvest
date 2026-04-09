@@ -1,0 +1,29 @@
+# Dependencies (reinstalled by ebextensions)
+node_modules/
+vendor/
+
+# Environment — set these in EB environment configuration, not here
+.env
+.env.*
+
+# Local dev / IDE
+.git/
+.github/
+.DS_Store
+Thumbs.db
+/.vscode
+/.idea
+/.nova
+/.zed
+
+# Tests
+/tests/
+
+# Runtime artifacts
+storage/framework/cache/data/
+storage/framework/sessions/
+storage/framework/views/
+storage/logs/
+public/hot
+
+# Built assets are included (do not ignore public/build)
